@@ -1,0 +1,14 @@
+{
+  "name": "aula-exemplo-jp-ia",
+  "private": true,
+  "scripts": {
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:test": "npm --prefix frontend test",
+    "frontend:lint": "npm --prefix frontend run lint",
+    "backend:dev": "npm --prefix backend run dev",
+    "backend:test": "npm --prefix backend test",
+    "api:dev": "npm --prefix backend/bella-italia-api run dev",
+    "api:test": "npm --prefix backend/bella-italia-api test"
+  }
+}
